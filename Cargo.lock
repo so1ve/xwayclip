@@ -700,9 +700,9 @@ dependencies = [
 
 [[package]]
 name = "wl-clipboard-watch"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4c85e1a4df6e4f2ce630564c9d26a06a275f3dbc341888741e2859742695f98e"
+checksum = "88b98fe66319194995055cd9727e21a5ae19b905a3bfc454d4a305d5f1d9884e"
 dependencies = [
  "anyhow",
  "rustix",
